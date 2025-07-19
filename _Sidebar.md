@@ -6,5 +6,5 @@
 * [SponsorBlock](wiki/SponsorBlock)
 * [DeArrow](wiki/DeArrow)
 * [Tweaks for YouTube](wiki/Tweaks-for-YouTube)
-* [Dark Reader](wiki/Dark-Reader)
-* [TamperMonkey](wiki/TamperMonkey)
+* [Dark Reader](/Dark-Reader)
+* [TamperMonkey](/TamperMonkey)
