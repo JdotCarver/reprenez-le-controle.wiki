@@ -10,7 +10,7 @@ Les plateformes gagnent de l’argent tant quand vous restez connectés. Ainsi, 
 Mais chacun peux y faire quelque chose !  
 Pour protéger votre temps et votre énergie pour les domaines de votre vie qui sont **réellement** importants.  
 Fort heureusement, il y a encore des gens qui se battent pour **reprendre le contrôle**.  
-- Qui croient en un web **centré sur __l'individu__** (et pas "eH sAlUt lE cHaTt- !" ),  
+- Qui croient en un web **centré sur __l'individu__** (et pas "eH sALUt lE cHaTt- !" ),  
 - en l’**Open Source** (logiciels libres et modifiables)  
 - et même le **Droit à la Réparation** (je l'ai acheté, j'en fait ce que je veux).  
 
