@@ -1,4 +1,5 @@
-# Reprenez le Contrôle – Protégez votre Attention et votre Vie Privée
+# 🌟 Reprenez le Contrôle
+_Protégez votre Attention et votre Vie Privée_
 
 Bienvenue ! Ce Wiki rassemble des outils et conseils pour reprendre le contrôle de votre expérience web, protéger votre attention et votre vie privée.
 
