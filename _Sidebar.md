@@ -1,6 +1,7 @@
 # Reprenez le Contrôle
+* [🏠](https://github.com/JdotCarver/reprenez-le-controle/wiki/)
 ## 🌐 Étape 1 : Le Navigateur
-* [Navigateurs Recommandés](wiki/Navigateurs-Recommandes)
+* [Navigateurs Recommandés](https://github.com/JdotCarver/reprenez-le-controle/wiki/Navigateurs-Recommandes)
 ## 🔧 Étape 2 : Les Outils Essentiels
 * [uBlock Origin](https://github.com/JdotCarver/reprenez-le-controle/wiki/uBlock-Origin)
 * [SponsorBlock](https://github.com/JdotCarver/reprenez-le-controle/wiki/SponsorBlock)
