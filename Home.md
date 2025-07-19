@@ -15,7 +15,7 @@ Fort heureusement, il y a encore des gens qui se battent pour **reprendre le con
 - en l’**Open Source** (logiciels libres et modifiables)  
 - et même le **Droit à la Réparation** (je l'ai acheté, j'en fait ce que je veux).  
 
-Voici une sélection d’outils et de ressources pour personnaliser votre expérience YouTube et web.  
+Voici une sélection d’outils et de ressources pour personnaliser votre expérience YouTube et internet.  
 *Je priorise Windows et Android car ce sont les plateformes que j'utilise, mais la plupart sont cross-platform*  
 
 ## Table des Matières
