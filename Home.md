@@ -18,14 +18,3 @@ Fort heureusement, il y a encore des gens qui se battent pour **reprendre le con
 
 Voici une sélection d’outils et de ressources pour personnaliser votre expérience YouTube et internet.  
 *Je priorise Windows et Android car ce sont les plateformes que j'utilise, mais la plupart sont cross-platform*  
-
-## Table des Matières
-
-- [Navigateurs Recommandés](wiki/Navigateurs-Recommandes)
-- [Outils Essentiels](wiki/Outils-Essentiels)
-    - [uBlock Origin](wiki/uBlock-Origin)
-    - [SponsorBlock](wiki/SponsorBlock)
-    - [DeArrow](wiki/DeArrow)
-    - [Tweaks for YouTube](wiki/Tweaks-for-YouTube)
-    - [Dark Reader](wiki/Dark-Reader)
-    - [TamperMonkey](wiki/TamperMonkey)
