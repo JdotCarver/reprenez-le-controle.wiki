@@ -5,9 +5,7 @@ L’internet moderne est conçu pour capter votre attention le plus longtemps po
 Les plateformes gagnent de l’argent tant quand vous restez connectés. Ainsi, tous les stratagèmes sont bons pour vous garder *biieeen* chez eux.  
 
    
--# [Muahahahaaaa!]  
-:GrabLeft:  → Toi ← :GrabRight: 
-
+<img width="146" height="69" alt="image" src="https://github.com/user-attachments/assets/6ef452cb-e487-4601-9e59-d9dfbf5893ef" />  
    
 Mais chacun peux y faire quelque chose !  
 Pour protéger votre temps et votre énergie pour les domaines de votre vie qui sont **réellement** importants.  
