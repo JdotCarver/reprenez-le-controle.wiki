@@ -1,1 +1,1 @@
-Custom footer ⚽🏃
+[🏠 Wiki Home Page](https://github.com/JdotCarver/reprenez-le-controle/wiki)  |  [Discord](https://IDLT.tv/gg) • [YouTube](https://IDLT.tv/YT) • [Twitch](https://IDLT.tv/Twitch)
