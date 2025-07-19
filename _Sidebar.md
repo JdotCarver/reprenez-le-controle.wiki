@@ -1,10 +1,10 @@
 # Reprenez le Contrôle
 ## 🌐 Étape 1 : Le Navigateur
-* [Navigateurs Recommandés](https://github.com/JdotCarver/reprenez-le-controle/wiki/Navigateurs-Recommandes)
+* [Navigateurs Recommandés](wiki/Navigateurs-Recommandes)
 ## 🔧 Étape 2 : Les Outils Essentiels
-* [uBlock Origin](https://github.com/JdotCarver/reprenez-le-controle/wiki/uBlock-Origin)
-* [SponsorBlock](https://github.com/JdotCarver/reprenez-le-controle/wiki/SponsorBlock)
-* [DeArrow](https://github.com/JdotCarver/reprenez-le-controle/wiki/DeArrow)
-* [Tweaks for YouTube](https://github.com/JdotCarver/reprenez-le-controle/wiki/Tweaks-for-YouTube)
-* [Dark Reader](https://github.com/JdotCarver/reprenez-le-controle/wiki/Dark-Reader)
-* [TamperMonkey](https://github.com/JdotCarver/reprenez-le-controle/wiki/TamperMonkey)
+* [uBlock Origin](wiki/uBlock-Origin)
+* [SponsorBlock](wiki/SponsorBlock)
+* [DeArrow](wiki/DeArrow)
+* [Tweaks for YouTube](wiki/Tweaks-for-YouTube)
+* [Dark Reader](wiki/Dark-Reader)
+* [TamperMonkey](wiki/TamperMonkey)
